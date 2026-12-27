@@ -8,3 +8,5 @@ Everything under the note's "Not on the website" heading is left out, and the bu
 
     python3 -m unittest        # tests
     ./publish.sh now           # publish without waiting for the timer
+
+CNAME record: `cv` -> `gerrygoo.github.io`.
