@@ -24,7 +24,9 @@ h2, h3 {{ break-after: avoid }}
 </style>
 </head>
 <body>
+<!--email_off--> <!-- stops Cloudflare from hiding the email behind a script -->
 {body}
+<!--/email_off-->
 </body>
 </html>
 """
