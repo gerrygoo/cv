@@ -1,0 +1,6 @@
+[Unit]
+Description=Publish cv.ggo.blue from the vault note
+
+[Service]
+Type=oneshot
+ExecStart=%h/code/cv/publish.sh

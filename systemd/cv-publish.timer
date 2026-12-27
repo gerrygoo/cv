@@ -1,0 +1,9 @@
+[Unit]
+Description=Check the CV note for changes every 10 minutes
+
+[Timer]
+OnCalendar=*:0/10
+Persistent=true
+
+[Install]
+WantedBy=timers.target
